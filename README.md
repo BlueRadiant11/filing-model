@@ -29,3 +29,7 @@ Tests: `.venv/bin/python -m pytest`
 - **No 10-K, no model.** Foreign companies that file 20-Fs, and new holding companies or spin-offs, get a message instead.
 - Peers are limited to companies that file 10-Ks, and forward earnings have to be typed in.
 - Share prices come from Yahoo Finance's public chart feed, which can stop working without notice. You can type the price instead.
+
+## How it was built
+
+Built with Claude Code. I set what it should do, made the calls along the way and tried it as it was built. Claude wrote the code and the tests.
