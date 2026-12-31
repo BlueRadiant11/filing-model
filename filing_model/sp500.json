@@ -1,0 +1,3020 @@
+{
+"MMM": [
+66740,
+"3841",
+"Industrials",
+"Industrial Conglomerates"
+],
+"AOS": [
+91142,
+"3630",
+"Industrials",
+"Building Products"
+],
+"ABT": [
+1800,
+"2834",
+"Health Care",
+"Health Care Equipment"
+],
+"ABBV": [
+1551152,
+"2834",
+"Health Care",
+"Biotechnology"
+],
+"ACN": [
+1467373,
+"7389",
+"Information Technology",
+"IT Consulting & Other Services"
+],
+"ADBE": [
+796343,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"AMD": [
+2488,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"AFL": [
+4977,
+"6321",
+"Financials",
+"Life & Health Insurance"
+],
+"A": [
+1090872,
+"3826",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"APD": [
+2969,
+"2810",
+"Materials",
+"Industrial Gases"
+],
+"ABNB": [
+1559720,
+"7340",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"AKAM": [
+1086222,
+"7389",
+"Information Technology",
+"Internet Services & Infrastructure"
+],
+"ALB": [
+915913,
+"2821",
+"Materials",
+"Specialty Chemicals"
+],
+"ALGN": [
+1097149,
+"3842",
+"Health Care",
+"Health Care Supplies"
+],
+"ALLE": [
+1579241,
+"7381",
+"Industrials",
+"Building Products"
+],
+"LNT": [
+352541,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"ALL": [
+899051,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"GOOGL": [
+1652044,
+"7370",
+"Communication Services",
+"Interactive Media & Services"
+],
+"GOOG": [
+1652044,
+"7370",
+"Communication Services",
+"Interactive Media & Services"
+],
+"MO": [
+764180,
+"2111",
+"Consumer Staples",
+"Tobacco"
+],
+"AMZN": [
+1018724,
+"5961",
+"Consumer Discretionary",
+"Broadline Retail"
+],
+"AMCR": [
+1748790,
+"3990",
+"Materials",
+"Paper & Plastic Packaging Products & Materials"
+],
+"AEE": [
+1002910,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"AEP": [
+4904,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"AXP": [
+4962,
+"6199",
+"Financials",
+"Consumer Finance"
+],
+"AIG": [
+5272,
+"6331",
+"Financials",
+"Multi-line Insurance"
+],
+"AMT": [
+1053507,
+"6798",
+"Real Estate",
+"Telecom Tower REITs"
+],
+"AWK": [
+1410636,
+"4941",
+"Utilities",
+"Water Utilities"
+],
+"AMP": [
+820027,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"AME": [
+1037868,
+"3823",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"AMGN": [
+318154,
+"2836",
+"Health Care",
+"Biotechnology"
+],
+"APH": [
+820313,
+"3678",
+"Information Technology",
+"Electronic Components"
+],
+"ADI": [
+6281,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"AON": [
+315293,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"APA": [
+1841666,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"APO": [
+1858681,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"AAPL": [
+320193,
+"3571",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"AMAT": [
+6951,
+"3674",
+"Information Technology",
+"Semiconductor Materials & Equipment"
+],
+"APP": [
+1751008,
+"7370",
+"Communication Services",
+"Advertising"
+],
+"APTV": [
+1521332,
+"3714",
+"Consumer Discretionary",
+"Automotive Parts & Equipment"
+],
+"ACGL": [
+947484,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"ADM": [
+7084,
+"2070",
+"Consumer Staples",
+"Agricultural Products & Services"
+],
+"ARES": [
+1176948,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"ANET": [
+1596532,
+"3576",
+"Information Technology",
+"Communications Equipment"
+],
+"AJG": [
+354190,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"AIZ": [
+1267238,
+"6399",
+"Financials",
+"Multi-line Insurance"
+],
+"T": [
+732717,
+"4813",
+"Communication Services",
+"Integrated Telecommunication Services"
+],
+"ATO": [
+731802,
+"4924",
+"Utilities",
+"Gas Utilities"
+],
+"ADSK": [
+769397,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"ADP": [
+8670,
+"7374",
+"Industrials",
+"Human Resource & Employment Services"
+],
+"AZO": [
+866787,
+"5531",
+"Consumer Discretionary",
+"Automotive Retail"
+],
+"AVY": [
+8818,
+"2670",
+"Materials",
+"Paper & Plastic Packaging Products & Materials"
+],
+"AXON": [
+1069183,
+"3480",
+"Industrials",
+"Aerospace & Defense"
+],
+"BKR": [
+1701605,
+"3533",
+"Energy",
+"Oil & Gas Equipment & Services"
+],
+"BALL": [
+9389,
+"3411",
+"Materials",
+"Metal, Glass & Plastic Containers"
+],
+"BAC": [
+70858,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"BAX": [
+10456,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"BDX": [
+10795,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"BRK-B": [
+1067983,
+"6331",
+"Financials",
+"Multi-Sector Holdings"
+],
+"BBY": [
+764478,
+"5731",
+"Consumer Discretionary",
+"Computer & Electronics Retail"
+],
+"BIIB": [
+875045,
+"2836",
+"Health Care",
+"Biotechnology"
+],
+"BLK": [
+2012383,
+"6211",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"BX": [
+1393818,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"XYZ": [
+1512673,
+"7372",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"BE": [
+1664703,
+"3620",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"BNY": [
+1390777,
+"6022",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"BA": [
+12927,
+"3721",
+"Industrials",
+"Aerospace & Defense"
+],
+"BKNG": [
+1075531,
+"4700",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"BSX": [
+885725,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"BMY": [
+14272,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"AVGO": [
+1730168,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"BR": [
+1383312,
+"7389",
+"Industrials",
+"Data Processing & Outsourced Services"
+],
+"BRO": [
+79282,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"BF-B": [
+14693,
+"2080",
+"Consumer Staples",
+"Distillers & Vintners"
+],
+"BG": [
+1996862,
+"2070",
+"Consumer Staples",
+"Agricultural Products & Services"
+],
+"BXP": [
+1037540,
+"6798",
+"Real Estate",
+"Office REITs"
+],
+"CHRW": [
+1043277,
+"4731",
+"Industrials",
+"Air Freight & Logistics"
+],
+"CDNS": [
+813672,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"CPT": [
+906345,
+"6798",
+"Real Estate",
+"Multi-Family Residential REITs"
+],
+"COF": [
+927628,
+"6021",
+"Financials",
+"Consumer Finance"
+],
+"CAH": [
+721371,
+"5122",
+"Health Care",
+"Health Care Distributors"
+],
+"CCL": [
+815097,
+"4400",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"CARR": [
+1783180,
+"3585",
+"Industrials",
+"Building Products"
+],
+"CVNA": [
+1690820,
+"5500",
+"Consumer Discretionary",
+"Automotive Retail"
+],
+"CASY": [
+726958,
+"5500",
+"Consumer Staples",
+"Food Retail"
+],
+"CAT": [
+18230,
+"3531",
+"Industrials",
+"Construction Machinery & Heavy Transportation Equipment"
+],
+"CBOE": [
+1374310,
+"6200",
+"Financials",
+"Financial Exchanges & Data"
+],
+"CBRE": [
+1138118,
+"6500",
+"Real Estate",
+"Real Estate Services"
+],
+"CDW": [
+1402057,
+"5961",
+"Information Technology",
+"Technology Distributors"
+],
+"COR": [
+1140859,
+"5122",
+"Health Care",
+"Health Care Distributors"
+],
+"CNC": [
+1071739,
+"6324",
+"Health Care",
+"Managed Health Care"
+],
+"CNP": [
+1130310,
+"4911",
+"Utilities",
+"Multi-Utilities"
+],
+"CF": [
+1324404,
+"2870",
+"Materials",
+"Fertilizers & Agricultural Chemicals"
+],
+"CRL": [
+1100682,
+"8731",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"SCHW": [
+316709,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"CHTR": [
+1091667,
+"4841",
+"Communication Services",
+"Cable & Satellite"
+],
+"LNG": [
+3570,
+"4924",
+"Energy",
+"Oil & Gas Storage & Transportation"
+],
+"CVX": [
+93410,
+"2911",
+"Energy",
+"Integrated Oil & Gas"
+],
+"CMG": [
+1058090,
+"5812",
+"Consumer Discretionary",
+"Restaurants"
+],
+"CB": [
+896159,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"CHD": [
+313927,
+"2840",
+"Consumer Staples",
+"Household Products"
+],
+"CIEN": [
+936395,
+"3661",
+"Information Technology",
+"Communications Equipment"
+],
+"CI": [
+1739940,
+"6324",
+"Health Care",
+"Health Care Services"
+],
+"CINF": [
+20286,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"CTAS": [
+723254,
+"2320",
+"Industrials",
+"Diversified Support Services"
+],
+"CSCO": [
+858877,
+"3576",
+"Information Technology",
+"Communications Equipment"
+],
+"C": [
+831001,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"CFG": [
+759944,
+"6022",
+"Financials",
+"Regional Banks"
+],
+"CLX": [
+21076,
+"2842",
+"Consumer Staples",
+"Household Products"
+],
+"CME": [
+1156375,
+"6200",
+"Financials",
+"Financial Exchanges & Data"
+],
+"CMS": [
+811156,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"KO": [
+21344,
+"2080",
+"Consumer Staples",
+"Soft Drinks & Non-alcoholic Beverages"
+],
+"CTSH": [
+1058290,
+"7371",
+"Information Technology",
+"IT Consulting & Other Services"
+],
+"COHR": [
+820318,
+"3827",
+"Information Technology",
+"Electronic Components"
+],
+"COIN": [
+1679788,
+"6199",
+"Financials",
+"Financial Exchanges & Data"
+],
+"CL": [
+21665,
+"2844",
+"Consumer Staples",
+"Household Products"
+],
+"CMCSA": [
+1166691,
+"4841",
+"Communication Services",
+"Cable & Satellite"
+],
+"FIX": [
+1035983,
+"1731",
+"Industrials",
+"Construction & Engineering"
+],
+"COP": [
+1163165,
+"2911",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"ED": [
+1047862,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"STZ": [
+16918,
+"2080",
+"Consumer Staples",
+"Distillers & Vintners"
+],
+"CEG": [
+1868275,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"COO": [
+711404,
+"3851",
+"Health Care",
+"Health Care Supplies"
+],
+"CPRT": [
+900075,
+"5500",
+"Industrials",
+"Diversified Support Services"
+],
+"GLW": [
+24741,
+"3357",
+"Information Technology",
+"Electronic Components"
+],
+"CPAY": [
+1175454,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"CSGP": [
+1057352,
+"7389",
+"Real Estate",
+"Real Estate Services"
+],
+"COST": [
+909832,
+"5331",
+"Consumer Staples",
+"Consumer Staples Merchandise Retail"
+],
+"CRH": [
+849395,
+"3241",
+"Materials",
+"Construction Materials"
+],
+"CRWD": [
+1535527,
+"7372",
+"Information Technology",
+"Systems Software"
+],
+"CCI": [
+1051470,
+"6798",
+"Real Estate",
+"Telecom Tower REITs"
+],
+"CSX": [
+277948,
+"4011",
+"Industrials",
+"Rail Transportation"
+],
+"CMI": [
+26172,
+"3510",
+"Industrials",
+"Construction Machinery & Heavy Transportation Equipment"
+],
+"CVS": [
+64803,
+"5912",
+"Health Care",
+"Health Care Services"
+],
+"DHR": [
+313616,
+"3823",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"DRI": [
+940944,
+"5812",
+"Consumer Discretionary",
+"Restaurants"
+],
+"DDOG": [
+1561550,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"DVA": [
+927066,
+"8090",
+"Health Care",
+"Health Care Services"
+],
+"DECK": [
+910521,
+"3021",
+"Consumer Discretionary",
+"Footwear"
+],
+"DE": [
+315189,
+"3523",
+"Industrials",
+"Agricultural & Farm Machinery"
+],
+"DELL": [
+1571996,
+"3571",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"DAL": [
+27904,
+"4512",
+"Industrials",
+"Passenger Airlines"
+],
+"DVN": [
+1090012,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"DXCM": [
+1093557,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"FANG": [
+1539838,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"DLR": [
+1297996,
+"6798",
+"Real Estate",
+"Data Center REITs"
+],
+"DG": [
+29534,
+"5331",
+"Consumer Staples",
+"Consumer Staples Merchandise Retail"
+],
+"DLTR": [
+935703,
+"5331",
+"Consumer Staples",
+"Consumer Staples Merchandise Retail"
+],
+"D": [
+715957,
+"4911",
+"Utilities",
+"Multi-Utilities"
+],
+"DPZ": [
+1286681,
+"5140",
+"Consumer Discretionary",
+"Restaurants"
+],
+"DASH": [
+1792789,
+"7389",
+"Consumer Discretionary",
+"Specialized Consumer Services"
+],
+"DOV": [
+29905,
+"3530",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"DOW": [
+1751788,
+"2821",
+"Materials",
+"Commodity Chemicals"
+],
+"DHI": [
+882184,
+"1531",
+"Consumer Discretionary",
+"Homebuilding"
+],
+"DTE": [
+936340,
+"4911",
+"Utilities",
+"Multi-Utilities"
+],
+"DUK": [
+1326160,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"DD": [
+1666700,
+"2821",
+"Industrials",
+"Industrial Conglomerates"
+],
+"ETN": [
+1551182,
+"3590",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"EBAY": [
+1065088,
+"7389",
+"Consumer Discretionary",
+"Broadline Retail"
+],
+"ECHO": [
+1415404,
+"4899",
+"Communication Services",
+"Wireless Telecommunication Services"
+],
+"ECL": [
+31462,
+"2840",
+"Materials",
+"Specialty Chemicals"
+],
+"EIX": [
+827052,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"EW": [
+1099800,
+"3842",
+"Health Care",
+"Health Care Equipment"
+],
+"ELV": [
+1156039,
+"6324",
+"Health Care",
+"Managed Health Care"
+],
+"EME": [
+105634,
+"1731",
+"Industrials",
+"Construction & Engineering"
+],
+"EMR": [
+32604,
+"3600",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"ETR": [
+65984,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"EOG": [
+821189,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"EQT": [
+33213,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"EFX": [
+33185,
+"7320",
+"Industrials",
+"Research & Consulting Services"
+],
+"EQIX": [
+1101239,
+"6798",
+"Real Estate",
+"Data Center REITs"
+],
+"ERIE": [
+922621,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"ESS": [
+920522,
+"6798",
+"Real Estate",
+"Multi-Family Residential REITs"
+],
+"EL": [
+1001250,
+"2844",
+"Consumer Staples",
+"Personal Care Products"
+],
+"EG": [
+1095073,
+"6331",
+"Financials",
+"Reinsurance"
+],
+"EVRG": [
+1711269,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"P": [
+1474432,
+"3572",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"ES": [
+72741,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"EXC": [
+1109357,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"EXE": [
+895126,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"EXPE": [
+1324424,
+"4700",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"EXPD": [
+746515,
+"4731",
+"Industrials",
+"Air Freight & Logistics"
+],
+"EXR": [
+1289490,
+"6798",
+"Real Estate",
+"Self-Storage REITs"
+],
+"XOM": [
+2115436,
+"2911",
+"Energy",
+"Integrated Oil & Gas"
+],
+"FFIV": [
+1048695,
+"3576",
+"Information Technology",
+"Communications Equipment"
+],
+"FDS": [
+1013237,
+"7370",
+"Financials",
+"Financial Exchanges & Data"
+],
+"FICO": [
+814547,
+"7389",
+"Information Technology",
+"Application Software"
+],
+"FAST": [
+815556,
+"5200",
+"Industrials",
+"Trading Companies & Distributors"
+],
+"FRT": [
+34903,
+"6798",
+"Real Estate",
+"Retail REITs"
+],
+"FDX": [
+1048911,
+"4513",
+"Industrials",
+"Air Freight & Logistics"
+],
+"FDXF": [
+2082247,
+"4513",
+"Industrials",
+"Cargo Ground Transportation"
+],
+"FERG": [
+2011641,
+"5070",
+"Industrials",
+"Trading Companies & Distributors"
+],
+"FIS": [
+1136893,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"FITB": [
+35527,
+"6022",
+"Financials",
+"Regional Banks"
+],
+"FSLR": [
+1274494,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"FE": [
+1031296,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"FISV": [
+798354,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"FLEX": [
+866374,
+"3672",
+"Information Technology",
+"Electronic Manufacturing Services"
+],
+"F": [
+37996,
+"3711",
+"Consumer Discretionary",
+"Automobile Manufacturers"
+],
+"FTNT": [
+1262039,
+"3577",
+"Information Technology",
+"Systems Software"
+],
+"FTV": [
+1659166,
+"3823",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"FOXA": [
+1754301,
+"4833",
+"Communication Services",
+"Broadcasting"
+],
+"FOX": [
+1754301,
+"4833",
+"Communication Services",
+"Broadcasting"
+],
+"BEN": [
+38777,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"FCX": [
+831259,
+"1000",
+"Materials",
+"Copper"
+],
+"GRMN": [
+1121788,
+"3812",
+"Consumer Discretionary",
+"Consumer Electronics"
+],
+"IT": [
+749251,
+"8741",
+"Information Technology",
+"IT Consulting & Other Services"
+],
+"GE": [
+40545,
+"3600",
+"Industrials",
+"Aerospace & Defense"
+],
+"GEHC": [
+1932393,
+"3844",
+"Health Care",
+"Health Care Equipment"
+],
+"GEV": [
+1996810,
+"3600",
+"Industrials",
+"Heavy Electrical Equipment"
+],
+"GEN": [
+849399,
+"7372",
+"Information Technology",
+"Systems Software"
+],
+"GNRC": [
+1474735,
+"3621",
+"Industrials",
+"Heavy Electrical Equipment"
+],
+"GD": [
+40533,
+"3730",
+"Industrials",
+"Aerospace & Defense"
+],
+"GIS": [
+40704,
+"2040",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"GM": [
+1467858,
+"3711",
+"Consumer Discretionary",
+"Automobile Manufacturers"
+],
+"GPC": [
+40987,
+"5013",
+"Consumer Discretionary",
+"Distributors"
+],
+"GILD": [
+882095,
+"2836",
+"Health Care",
+"Biotechnology"
+],
+"GPN": [
+1123360,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"GL": [
+320335,
+"6311",
+"Financials",
+"Life & Health Insurance"
+],
+"GDDY": [
+1609711,
+"7373",
+"Information Technology",
+"Internet Services & Infrastructure"
+],
+"GS": [
+886982,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"HAL": [
+45012,
+"1389",
+"Energy",
+"Oil & Gas Equipment & Services"
+],
+"HIG": [
+874766,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"HAS": [
+46080,
+"3944",
+"Consumer Discretionary",
+"Leisure Products"
+],
+"HCA": [
+860730,
+"8062",
+"Health Care",
+"Health Care Facilities"
+],
+"DOC": [
+765880,
+"6798",
+"Real Estate",
+"Health Care REITs"
+],
+"HSIC": [
+1000228,
+"5047",
+"Health Care",
+"Health Care Distributors"
+],
+"HSY": [
+47111,
+"2060",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"HPE": [
+1645590,
+"3570",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"HLT": [
+1585689,
+"7011",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"HD": [
+354950,
+"5211",
+"Consumer Discretionary",
+"Home Improvement Retail"
+],
+"HONA": [
+2089271,
+"",
+"Industrials",
+"Aerospace & Defense"
+],
+"HON": [
+773840,
+"3724",
+"Industrials",
+"Industrial Conglomerates"
+],
+"HRL": [
+48465,
+"2011",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"HST": [
+1070750,
+"6798",
+"Real Estate",
+"Hotel & Resort REITs"
+],
+"HWM": [
+4281,
+"3350",
+"Industrials",
+"Aerospace & Defense"
+],
+"HPQ": [
+47217,
+"3570",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"HUBB": [
+48898,
+"3670",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"HUM": [
+49071,
+"6324",
+"Health Care",
+"Managed Health Care"
+],
+"HBAN": [
+49196,
+"6021",
+"Financials",
+"Regional Banks"
+],
+"HII": [
+1501585,
+"3730",
+"Industrials",
+"Aerospace & Defense"
+],
+"IBM": [
+51143,
+"3570",
+"Information Technology",
+"IT Consulting & Other Services"
+],
+"IEX": [
+832101,
+"3561",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"IDXX": [
+874716,
+"2835",
+"Health Care",
+"Health Care Equipment"
+],
+"ITW": [
+49826,
+"3560",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"ILMN": [
+1110803,
+"3826",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"INCY": [
+879169,
+"8731",
+"Health Care",
+"Biotechnology"
+],
+"IR": [
+1699150,
+"3560",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"PODD": [
+1145197,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"INTC": [
+50863,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"IBKR": [
+1381197,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"ICE": [
+1571949,
+"6200",
+"Financials",
+"Financial Exchanges & Data"
+],
+"IFF": [
+51253,
+"2860",
+"Materials",
+"Specialty Chemicals"
+],
+"IP": [
+51434,
+"2621",
+"Materials",
+"Paper & Plastic Packaging Products & Materials"
+],
+"INTU": [
+896878,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"ISRG": [
+1035267,
+"3842",
+"Health Care",
+"Health Care Equipment"
+],
+"IVZ": [
+914208,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"INVH": [
+1687229,
+"6510",
+"Real Estate",
+"Single-Family Residential REITs"
+],
+"IQV": [
+1478242,
+"8731",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"IRM": [
+1020569,
+"6798",
+"Real Estate",
+"Other Specialized REITs"
+],
+"JBHT": [
+728535,
+"4213",
+"Industrials",
+"Cargo Ground Transportation"
+],
+"JBL": [
+898293,
+"3672",
+"Information Technology",
+"Electronic Manufacturing Services"
+],
+"JKHY": [
+779152,
+"7373",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"J": [
+52988,
+"1600",
+"Industrials",
+"Construction & Engineering"
+],
+"JNJ": [
+200406,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"JCI": [
+833444,
+"3585",
+"Industrials",
+"Building Products"
+],
+"JPM": [
+19617,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"KDP": [
+1418135,
+"2080",
+"Consumer Staples",
+"Soft Drinks & Non-alcoholic Beverages"
+],
+"KEY": [
+91576,
+"6021",
+"Financials",
+"Regional Banks"
+],
+"KEYS": [
+1601046,
+"3823",
+"Information Technology",
+"Electronic Equipment & Instruments"
+],
+"KMB": [
+55785,
+"2670",
+"Consumer Staples",
+"Household Products"
+],
+"KIM": [
+879101,
+"6798",
+"Real Estate",
+"Retail REITs"
+],
+"KMI": [
+1506307,
+"4922",
+"Energy",
+"Oil & Gas Storage & Transportation"
+],
+"KKR": [
+1404912,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"KLAC": [
+319201,
+"3827",
+"Information Technology",
+"Semiconductor Materials & Equipment"
+],
+"KHC": [
+1637459,
+"2030",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"KR": [
+56873,
+"5411",
+"Consumer Staples",
+"Food Retail"
+],
+"LHX": [
+202058,
+"3812",
+"Industrials",
+"Aerospace & Defense"
+],
+"LH": [
+920148,
+"8071",
+"Health Care",
+"Health Care Services"
+],
+"LRCX": [
+707549,
+"3559",
+"Information Technology",
+"Semiconductor Materials & Equipment"
+],
+"LVS": [
+1300514,
+"7011",
+"Consumer Discretionary",
+"Casinos & Gaming"
+],
+"LDOS": [
+1336920,
+"7373",
+"Industrials",
+"Diversified Support Services"
+],
+"LEN": [
+920760,
+"1520",
+"Consumer Discretionary",
+"Homebuilding"
+],
+"LII": [
+1069202,
+"3585",
+"Industrials",
+"Building Products"
+],
+"LLY": [
+59478,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"LIN": [
+1707925,
+"2810",
+"Materials",
+"Industrial Gases"
+],
+"LYV": [
+1335258,
+"7900",
+"Communication Services",
+"Movies & Entertainment"
+],
+"LMT": [
+936468,
+"3760",
+"Industrials",
+"Aerospace & Defense"
+],
+"L": [
+60086,
+"6331",
+"Financials",
+"Multi-line Insurance"
+],
+"LOW": [
+60667,
+"5211",
+"Consumer Discretionary",
+"Home Improvement Retail"
+],
+"LULU": [
+1397187,
+"2300",
+"Consumer Discretionary",
+"Apparel, Accessories & Luxury Goods"
+],
+"LITE": [
+1633978,
+"3669",
+"Information Technology",
+"Communications Equipment"
+],
+"LYB": [
+1489393,
+"2860",
+"Materials",
+"Specialty Chemicals"
+],
+"MTB": [
+36270,
+"6022",
+"Financials",
+"Regional Banks"
+],
+"MPC": [
+1510295,
+"2911",
+"Energy",
+"Oil & Gas Refining & Marketing"
+],
+"MAR": [
+1048286,
+"7011",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"MRSH": [
+62709,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"MLM": [
+916076,
+"1400",
+"Materials",
+"Construction Materials"
+],
+"MRVL": [
+1835632,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"MAS": [
+62996,
+"3430",
+"Industrials",
+"Building Products"
+],
+"MA": [
+1141391,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"MKC": [
+63754,
+"2090",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"MCD": [
+63908,
+"5812",
+"Consumer Discretionary",
+"Restaurants"
+],
+"MCK": [
+927653,
+"5122",
+"Health Care",
+"Health Care Distributors"
+],
+"MDT": [
+1613103,
+"3845",
+"Health Care",
+"Health Care Equipment"
+],
+"MRK": [
+310158,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"META": [
+1326801,
+"7370",
+"Communication Services",
+"Interactive Media & Services"
+],
+"MET": [
+1099219,
+"6311",
+"Financials",
+"Life & Health Insurance"
+],
+"MTD": [
+1037646,
+"3826",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"MGM": [
+789570,
+"7011",
+"Consumer Discretionary",
+"Casinos & Gaming"
+],
+"MCHP": [
+827054,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"MU": [
+723125,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"MSFT": [
+789019,
+"7372",
+"Information Technology",
+"Systems Software"
+],
+"MAA": [
+912595,
+"6798",
+"Real Estate",
+"Multi-Family Residential REITs"
+],
+"MRNA": [
+1682852,
+"2836",
+"Health Care",
+"Biotechnology"
+],
+"MDLZ": [
+1103982,
+"2000",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"MPWR": [
+1280452,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"MNST": [
+865752,
+"2086",
+"Consumer Staples",
+"Soft Drinks & Non-alcoholic Beverages"
+],
+"MCO": [
+1059556,
+"7320",
+"Financials",
+"Financial Exchanges & Data"
+],
+"MS": [
+895421,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"MSI": [
+68505,
+"3663",
+"Information Technology",
+"Communications Equipment"
+],
+"MSCI": [
+1408198,
+"7389",
+"Financials",
+"Financial Exchanges & Data"
+],
+"NDAQ": [
+1120193,
+"6200",
+"Financials",
+"Financial Exchanges & Data"
+],
+"NTAP": [
+1002047,
+"3572",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"NFLX": [
+1065280,
+"7841",
+"Communication Services",
+"Movies & Entertainment"
+],
+"NEM": [
+1164727,
+"1040",
+"Materials",
+"Gold"
+],
+"NWSA": [
+1564708,
+"2711",
+"Communication Services",
+"Publishing"
+],
+"NWS": [
+1564708,
+"2711",
+"Communication Services",
+"Publishing"
+],
+"NEE": [
+753308,
+"4911",
+"Utilities",
+"Multi-Utilities"
+],
+"NKE": [
+320187,
+"3021",
+"Consumer Discretionary",
+"Apparel, Accessories & Luxury Goods"
+],
+"NI": [
+1111711,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"NDSN": [
+72331,
+"3569",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"NSC": [
+702165,
+"4011",
+"Industrials",
+"Rail Transportation"
+],
+"NTRS": [
+73124,
+"6022",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"NOC": [
+1133421,
+"3812",
+"Industrials",
+"Aerospace & Defense"
+],
+"NCLH": [
+1513761,
+"4400",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"NRG": [
+1013871,
+"4911",
+"Utilities",
+"Independent Power Producers & Energy Traders"
+],
+"NUE": [
+73309,
+"3312",
+"Materials",
+"Steel"
+],
+"NVDA": [
+1045810,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"NVR": [
+906163,
+"1531",
+"Consumer Discretionary",
+"Homebuilding"
+],
+"NXPI": [
+1413447,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"ORLY": [
+898173,
+"5531",
+"Consumer Discretionary",
+"Automotive Retail"
+],
+"OXY": [
+797468,
+"1311",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"OKTA": [
+1660134,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"ODFL": [
+878927,
+"4213",
+"Industrials",
+"Cargo Ground Transportation"
+],
+"OMC": [
+29989,
+"7311",
+"Communication Services",
+"Advertising"
+],
+"ON": [
+1097864,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"OKE": [
+1039684,
+"4923",
+"Energy",
+"Oil & Gas Storage & Transportation"
+],
+"ORCL": [
+1341439,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"OTIS": [
+1781335,
+"3600",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"PCAR": [
+75362,
+"3711",
+"Industrials",
+"Construction Machinery & Heavy Transportation Equipment"
+],
+"PKG": [
+75677,
+"2650",
+"Materials",
+"Paper & Plastic Packaging Products & Materials"
+],
+"PLTR": [
+1321655,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"PANW": [
+1327567,
+"3577",
+"Information Technology",
+"Systems Software"
+],
+"PH": [
+76334,
+"3490",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"PAYX": [
+723531,
+"8700",
+"Industrials",
+"Human Resource & Employment Services"
+],
+"PYPL": [
+1633917,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"PNR": [
+77360,
+"3550",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"PEP": [
+77476,
+"2080",
+"Consumer Staples",
+"Soft Drinks & Non-alcoholic Beverages"
+],
+"PFE": [
+78003,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"PCG": [
+1004980,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"PM": [
+1413329,
+"2111",
+"Consumer Staples",
+"Tobacco"
+],
+"PSX": [
+1534701,
+"2911",
+"Energy",
+"Oil & Gas Refining & Marketing"
+],
+"PNW": [
+764622,
+"4911",
+"Utilities",
+"Multi-Utilities"
+],
+"PNC": [
+713676,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"PPG": [
+79879,
+"2851",
+"Materials",
+"Specialty Chemicals"
+],
+"PPL": [
+922224,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"PFG": [
+1126328,
+"6321",
+"Financials",
+"Life & Health Insurance"
+],
+"PG": [
+80424,
+"2840",
+"Consumer Staples",
+"Personal Care Products"
+],
+"PGR": [
+80661,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"PLD": [
+1045609,
+"6798",
+"Real Estate",
+"Industrial REITs"
+],
+"PRU": [
+1137774,
+"6311",
+"Financials",
+"Life & Health Insurance"
+],
+"PTC": [
+857005,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"PEG": [
+788784,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"PSA": [
+1393311,
+"6798",
+"Real Estate",
+"Self-Storage REITs"
+],
+"PHM": [
+822416,
+"1531",
+"Consumer Discretionary",
+"Homebuilding"
+],
+"Q": [
+2058873,
+"3674",
+"Information Technology",
+"Semiconductor Materials & Equipment"
+],
+"QCOM": [
+804328,
+"3663",
+"Information Technology",
+"Semiconductors"
+],
+"PWR": [
+1050915,
+"1731",
+"Industrials",
+"Construction & Engineering"
+],
+"DGX": [
+1022079,
+"8071",
+"Health Care",
+"Health Care Services"
+],
+"RL": [
+1037038,
+"2320",
+"Consumer Discretionary",
+"Apparel, Accessories & Luxury Goods"
+],
+"RJF": [
+720005,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"RDDT": [
+1713445,
+"7374",
+"Communication Services",
+"Interactive Media & Services"
+],
+"O": [
+726728,
+"6798",
+"Real Estate",
+"Retail REITs"
+],
+"REG": [
+910606,
+"6798",
+"Real Estate",
+"Retail REITs"
+],
+"REGN": [
+872589,
+"2834",
+"Health Care",
+"Biotechnology"
+],
+"RF": [
+1281761,
+"6021",
+"Financials",
+"Regional Banks"
+],
+"RSG": [
+1060391,
+"4953",
+"Industrials",
+"Environmental & Facilities Services"
+],
+"RMD": [
+943819,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"RVTY": [
+31791,
+"3826",
+"Health Care",
+"Health Care Equipment"
+],
+"HOOD": [
+1783879,
+"6211",
+"Financials",
+"Investment Banking & Brokerage"
+],
+"RKT": [
+1805284,
+"6162",
+"Financials",
+"Commercial & Residential Mortgage Finance"
+],
+"ROK": [
+1024478,
+"3829",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"ROIV": [
+1635088,
+"2834",
+"Health Care",
+"Biotechnology"
+],
+"ROL": [
+84839,
+"7340",
+"Industrials",
+"Environmental & Facilities Services"
+],
+"ROP": [
+882835,
+"3823",
+"Information Technology",
+"Electronic Equipment & Instruments"
+],
+"ROST": [
+745732,
+"5651",
+"Consumer Discretionary",
+"Apparel Retail"
+],
+"RCL": [
+884887,
+"4400",
+"Consumer Discretionary",
+"Hotels, Resorts & Cruise Lines"
+],
+"RTX": [
+101829,
+"3724",
+"Industrials",
+"Aerospace & Defense"
+],
+"SPGI": [
+64040,
+"7320",
+"Financials",
+"Financial Exchanges & Data"
+],
+"CRM": [
+1108524,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"SNDK": [
+2023554,
+"3572",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"SBAC": [
+1034054,
+"6798",
+"Real Estate",
+"Telecom Tower REITs"
+],
+"SLB": [
+87347,
+"1389",
+"Energy",
+"Oil & Gas Equipment & Services"
+],
+"STX": [
+1137789,
+"3572",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"SRE": [
+1032208,
+"4932",
+"Utilities",
+"Multi-Utilities"
+],
+"NOW": [
+1373715,
+"7372",
+"Information Technology",
+"Systems Software"
+],
+"SN": [
+1957132,
+"3630",
+"Consumer Discretionary",
+"Household Appliances"
+],
+"SHW": [
+89800,
+"5200",
+"Materials",
+"Specialty Chemicals"
+],
+"SPG": [
+1063761,
+"6798",
+"Real Estate",
+"Retail REITs"
+],
+"SKYD": [
+2041610,
+"4833",
+"Communication Services",
+"Movies & Entertainment"
+],
+"SWKS": [
+4127,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"SJM": [
+91419,
+"2033",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"SW": [
+2005951,
+"2650",
+"Materials",
+"Paper & Plastic Packaging Products & Materials"
+],
+"SNA": [
+91440,
+"3420",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"SOLV": [
+1964738,
+"3841",
+"Health Care",
+"Health Care Technology"
+],
+"SO": [
+92122,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"LUV": [
+92380,
+"4512",
+"Industrials",
+"Passenger Airlines"
+],
+"SWK": [
+93556,
+"3420",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"SBUX": [
+829224,
+"5810",
+"Consumer Discretionary",
+"Restaurants"
+],
+"STT": [
+93751,
+"6022",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"STLD": [
+1022671,
+"3312",
+"Materials",
+"Steel"
+],
+"STE": [
+1757898,
+"3842",
+"Health Care",
+"Health Care Equipment"
+],
+"SYK": [
+310764,
+"3841",
+"Health Care",
+"Health Care Equipment"
+],
+"SMCI": [
+1375365,
+"3571",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"SYF": [
+1601712,
+"6199",
+"Financials",
+"Consumer Finance"
+],
+"SNPS": [
+883241,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"SYY": [
+96021,
+"",
+"Consumer Staples",
+"Food Distributors"
+],
+"TMUS": [
+1283699,
+"4812",
+"Communication Services",
+"Wireless Telecommunication Services"
+],
+"TROW": [
+1113169,
+"6282",
+"Financials",
+"Asset Management & Custody Banks"
+],
+"TTWO": [
+946581,
+"7372",
+"Communication Services",
+"Interactive Home Entertainment"
+],
+"TPR": [
+1116132,
+"3100",
+"Consumer Discretionary",
+"Apparel, Accessories & Luxury Goods"
+],
+"TRGP": [
+1389170,
+"4922",
+"Energy",
+"Oil & Gas Storage & Transportation"
+],
+"TGT": [
+27419,
+"5331",
+"Consumer Staples",
+"Consumer Staples Merchandise Retail"
+],
+"TEL": [
+1385157,
+"5065",
+"Information Technology",
+"Electronic Manufacturing Services"
+],
+"TDY": [
+1094285,
+"3812",
+"Information Technology",
+"Electronic Equipment & Instruments"
+],
+"TER": [
+97210,
+"3825",
+"Information Technology",
+"Semiconductor Materials & Equipment"
+],
+"TSLA": [
+1318605,
+"3711",
+"Consumer Discretionary",
+"Automobile Manufacturers"
+],
+"TXN": [
+97476,
+"3674",
+"Information Technology",
+"Semiconductors"
+],
+"TPL": [
+1811074,
+"6792",
+"Energy",
+"Oil & Gas Exploration & Production"
+],
+"TXT": [
+217346,
+"3720",
+"Industrials",
+"Aerospace & Defense"
+],
+"TMO": [
+97745,
+"3829",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"TJX": [
+109198,
+"5651",
+"Consumer Discretionary",
+"Apparel Retail"
+],
+"TKO": [
+1973266,
+"7900",
+"Communication Services",
+"Movies & Entertainment"
+],
+"TSCO": [
+916365,
+"5200",
+"Consumer Discretionary",
+"Other Specialty Retail"
+],
+"TT": [
+1466258,
+"3822",
+"Industrials",
+"Building Products"
+],
+"TDG": [
+1260221,
+"3728",
+"Industrials",
+"Aerospace & Defense"
+],
+"TRV": [
+86312,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"TRMB": [
+864749,
+"3829",
+"Information Technology",
+"Application Software"
+],
+"TFC": [
+92230,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"TWLO": [
+1447669,
+"7372",
+"Information Technology",
+"Systems Software"
+],
+"TYL": [
+860731,
+"7372",
+"Information Technology",
+"Application Software"
+],
+"TSN": [
+100493,
+"2015",
+"Consumer Staples",
+"Packaged Foods & Meats"
+],
+"USB": [
+36104,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"UBER": [
+1543151,
+"7389",
+"Industrials",
+"Passenger Ground Transportation"
+],
+"UDR": [
+74208,
+"6798",
+"Real Estate",
+"Multi-Family Residential REITs"
+],
+"ULTA": [
+1403568,
+"5990",
+"Consumer Discretionary",
+"Other Specialty Retail"
+],
+"UNP": [
+100885,
+"4011",
+"Industrials",
+"Rail Transportation"
+],
+"UAL": [
+100517,
+"4512",
+"Industrials",
+"Passenger Airlines"
+],
+"UPS": [
+1090727,
+"4210",
+"Industrials",
+"Air Freight & Logistics"
+],
+"URI": [
+1067701,
+"7359",
+"Industrials",
+"Trading Companies & Distributors"
+],
+"UNH": [
+731766,
+"6324",
+"Health Care",
+"Managed Health Care"
+],
+"UHS": [
+352915,
+"8062",
+"Health Care",
+"Health Care Facilities"
+],
+"VLO": [
+1035002,
+"2911",
+"Energy",
+"Oil & Gas Refining & Marketing"
+],
+"VEEV": [
+1393052,
+"7372",
+"Health Care",
+"Health Care Technology"
+],
+"VTR": [
+740260,
+"6798",
+"Real Estate",
+"Health Care REITs"
+],
+"VLTO": [
+1967680,
+"3825",
+"Industrials",
+"Environmental & Facilities Services"
+],
+"VRSN": [
+1014473,
+"7371",
+"Information Technology",
+"Internet Services & Infrastructure"
+],
+"VRSK": [
+1442145,
+"7374",
+"Industrials",
+"Research & Consulting Services"
+],
+"VZ": [
+732712,
+"4813",
+"Communication Services",
+"Integrated Telecommunication Services"
+],
+"VRTX": [
+875320,
+"2834",
+"Health Care",
+"Biotechnology"
+],
+"VRT": [
+1674101,
+"3679",
+"Industrials",
+"Electrical Components & Equipment"
+],
+"VTRS": [
+1792044,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+],
+"VICI": [
+1705696,
+"6798",
+"Real Estate",
+"Hotel & Resort REITs"
+],
+"V": [
+1403161,
+"7389",
+"Financials",
+"Transaction & Payment Processing Services"
+],
+"VST": [
+1692819,
+"4911",
+"Utilities",
+"Electric Utilities"
+],
+"VMRK": [
+906107,
+"6798",
+"Real Estate",
+"Multi-Family Residential REITs"
+],
+"VMC": [
+1396009,
+"1400",
+"Materials",
+"Construction Materials"
+],
+"VYLR": [
+2128626,
+"",
+"Consumer Staples",
+"Agricultural Products & Services"
+],
+"WRB": [
+11544,
+"6331",
+"Financials",
+"Property & Casualty Insurance"
+],
+"GWW": [
+277135,
+"5000",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"WAB": [
+943452,
+"3743",
+"Industrials",
+"Construction Machinery & Heavy Transportation Equipment"
+],
+"WMT": [
+104169,
+"5331",
+"Consumer Staples",
+"Consumer Staples Merchandise Retail"
+],
+"DIS": [
+1744489,
+"7990",
+"Communication Services",
+"Movies & Entertainment"
+],
+"WM": [
+823768,
+"4953",
+"Industrials",
+"Environmental & Facilities Services"
+],
+"WAT": [
+1000697,
+"3826",
+"Health Care",
+"Life Sciences Tools & Services"
+],
+"WEC": [
+783325,
+"4931",
+"Utilities",
+"Electric Utilities"
+],
+"WFC": [
+72971,
+"6021",
+"Financials",
+"Diversified Banks"
+],
+"WELL": [
+766704,
+"6798",
+"Real Estate",
+"Health Care REITs"
+],
+"WST": [
+105770,
+"3841",
+"Health Care",
+"Health Care Supplies"
+],
+"WDC": [
+106040,
+"3572",
+"Information Technology",
+"Technology Hardware, Storage & Peripherals"
+],
+"WY": [
+106535,
+"6798",
+"Real Estate",
+"Timber REITs"
+],
+"WSM": [
+719955,
+"5700",
+"Consumer Discretionary",
+"Homefurnishing Retail"
+],
+"WMB": [
+107263,
+"4922",
+"Energy",
+"Oil & Gas Storage & Transportation"
+],
+"WTW": [
+1140536,
+"6411",
+"Financials",
+"Insurance Brokers"
+],
+"WDAY": [
+1327811,
+"7374",
+"Information Technology",
+"Application Software"
+],
+"WYNN": [
+1174922,
+"7011",
+"Consumer Discretionary",
+"Casinos & Gaming"
+],
+"XEL": [
+72903,
+"4931",
+"Utilities",
+"Multi-Utilities"
+],
+"XYL": [
+1524472,
+"3561",
+"Industrials",
+"Industrial Machinery & Supplies & Components"
+],
+"YUM": [
+1041061,
+"5812",
+"Consumer Discretionary",
+"Restaurants"
+],
+"ZBRA": [
+877212,
+"3560",
+"Information Technology",
+"Electronic Equipment & Instruments"
+],
+"ZBH": [
+1136869,
+"3842",
+"Health Care",
+"Health Care Equipment"
+],
+"ZTS": [
+1555280,
+"2834",
+"Health Care",
+"Pharmaceuticals"
+]
+}

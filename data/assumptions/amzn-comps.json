@@ -1,0 +1,75 @@
+{
+ "subject": {
+  "ticker": "AMZN",
+  "price": null,
+  "forward_eps": null,
+  "adjust_revenue": 0.0,
+  "adjust_ebitda": 0.0,
+  "adjust_net_income": 0.0,
+  "reason": "",
+  "split": 1.0
+ },
+ "peers": [
+  {
+   "ticker": "CVS",
+   "price": 79.58,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 0.6x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "WMT",
+   "price": 123.28,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 1.0x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "COST",
+   "price": 1051.19,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 0.4x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "HD",
+   "price": 325.46,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 0.2x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "KR",
+   "price": 68.19,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 0.2x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "TGT",
+   "price": 158.79,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: one of the closest in size from the same broad SEC industry group, because few close peers exist, revenue 0.1x as large.",
+   "split": 1.0
+  }
+ ],
+ "price_date": "2026-12-30"
+}

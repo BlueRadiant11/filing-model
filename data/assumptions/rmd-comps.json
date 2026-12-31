@@ -1,0 +1,75 @@
+{
+ "subject": {
+  "ticker": "RMD",
+  "price": null,
+  "forward_eps": null,
+  "adjust_revenue": -202,
+  "adjust_ebitda": -51,
+  "adjust_net_income": -69,
+  "reason": "Estimate. MatrixCare sold 2026-09-01, so about 11 of these 12 months still include it. FY2026 10-K: about $220M revenue, $28M operating profit after $28M amortization. Revenue 220 x 11/12 = 202. EBITDA 56 x 11/12 = 51. Net income: that operating profit (26) plus the $62M sale gain in the September 2026 10-Q, less 21% tax = 69.",
+  "split": 1.0
+ },
+ "peers": [
+  {
+   "ticker": "DXCM",
+   "price": 81.41,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 0.8x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "BAX",
+   "price": 25.64,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 2.0x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "PODD",
+   "price": 138.26,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 0.5x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "BDX",
+   "price": 213.71,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 3.3x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "BSX",
+   "price": 45.43,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 3.6x as large.",
+   "split": 1.0
+  },
+  {
+   "ticker": "SYK",
+   "price": 292.47,
+   "forward_eps": null,
+   "adjust_revenue": 0.0,
+   "adjust_ebitda": 0.0,
+   "adjust_net_income": 0.0,
+   "reason": "Picked by the app: same S&P industry (Health Care Equipment), revenue 4.4x as large.",
+   "split": 1.0
+  }
+ ],
+ "price_date": "2026-12-30"
+}
